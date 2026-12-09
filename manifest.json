@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "FB Bulk Unfollow",
+  "version": "1.0",
+  "description": "Facebook following list theke nirdishto songkhok page/profile unfollow kore.",
+  "permissions": ["activeTab"],
+  "action": { "default_popup": "popup.html", "default_title": "FB Bulk Unfollow" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*", "https://web.facebook.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
